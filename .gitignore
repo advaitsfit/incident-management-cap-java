@@ -29,3 +29,14 @@ hs_err*
 .vscode
 .idea
 .reloadtrigger
+
+# UI5 Build Output
+app/**/dist/
+app/**/coverage/
+
+# Deployment Artifacts
+resources/*.zip
+
+# OS files
+.DS_Store
+Thumbs.db
